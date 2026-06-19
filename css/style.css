@@ -1,0 +1,183 @@
+:root {
+    --bg-primary: #ff6b81;
+    --bg-primary-soft: #fff0f3;
+    --text-dark: #2b2b30;
+    --text-muted: #6b7280;
+    --surface: #fffaf5;
+    --surface-soft: #fff7f2;
+    --border: rgba(43, 43, 48, 0.06);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #fffaf6 0%, #ffffff 100%);
+    color: var(--text-dark);
+}
+
+.site-nav {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(14px);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    border-bottom: 1px solid rgba(43, 43, 48, 0.04);
+}
+
+.navbar-brand {
+    letter-spacing: 0.02em;
+}
+
+.nav-link {
+    color: #475569 !important;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--bg-primary) !important;
+    transform: translateY(-1px);
+}
+
+.hero-section {
+    min-height: 92vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(120deg, rgba(255,235,238,0.6), rgba(255,250,240,0.6)), url('https://kondishop.com.ua/image/catalog/kak-prigotovit-domashnee-morozhenoe-1.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,107,129,0.78) 0%, rgba(255,250,240,0.38) 40%, rgba(255,107,129,0.28) 100%);
+    mix-blend-mode: multiply;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-card,
+.feature-card,
+.contact-card,
+.info-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1.75rem;
+}
+
+.hero-card {
+    box-shadow: 0 28px 90px rgba(43, 43, 48, 0.12);
+}
+
+.hero-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 1.5rem;
+}
+
+.hero-card ul {
+    padding-left: 0;
+    margin-bottom: 1.25rem;
+}
+
+.hero-card li {
+    list-style: none;
+    margin-bottom: 0.75rem;
+}
+
+.hero-card li i {
+    color: var(--bg-primary);
+    margin-right: 0.75rem;
+}
+
+.btn-primary,
+.btn-outline-primary {
+    border-radius: 999px;
+}
+
+.btn-primary {
+    box-shadow: 0 20px 45px rgba(255,107,129,0.18);
+    background: linear-gradient(90deg, var(--bg-primary), #ff947a);
+    border: none;
+}
+
+.feature-card,
+.product-card,
+.contact-card,
+.info-box {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover,
+.product-card:hover,
+.info-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 24px 60px rgba(43, 43, 48, 0.12);
+}
+
+.feature-icon {
+    width: 64px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+    border-radius: 1.5rem;
+    background: rgba(255,107,129,0.08);
+    color: var(--bg-primary);
+    font-size: 1.5rem;
+}
+
+.product-card img {
+    height: 320px;
+    object-fit: cover;
+}
+
+.product-card .card-body {
+    padding: 1.75rem;
+}
+
+.contact-card {
+    padding: 2rem;
+}
+
+.contact-card a {
+    color: var(--text-dark);
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    color: var(--bg-primary);
+}
+
+.footer {
+    border-top: 1px solid rgba(43, 43, 48, 0.04);
+}
+
+.footer a:hover {
+    color: var(--bg-primary);
+}
+
+@media (max-width: 991px) {
+    .hero-section {
+        min-height: 80vh;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-section {
+        min-height: 70vh;
+        padding-top: 3rem;
+    }
+    .hero-card img {
+        height: 220px;
+    }
+}
